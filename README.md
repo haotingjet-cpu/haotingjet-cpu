@@ -11,6 +11,15 @@
 
 未來我希望加強我在前端部分的能力，像是 Svelte 這種，或是一路 wgpu 黑下去
 
+## 簡單專案介紹
+|專案名|說明|ai 專案|
+|:---|:---|:---|
+|[IdeForExam](https://github.com/haotingjet-cpu/IdeforExam)| 準備 `c++`考試用 IDE，支援在 IDE 中察看 [tioj](https://tioj.ck.tp.edu.tw/) 的題目|是|
+|[mie_simulation](https://github.com/haotingjet-cpu/mie_simulation)|米式散射的蒙地卡羅模擬範例|否|
+|[latex_lalala_cli](https://github.com/haotingjet-cpu/latex_lalala_cli)|快速建立小型 latex 專案架構|否|
+
+當然還有其他不過那些較不適我最想展示的了😅😅
+
 <!--
 **haotingjet-cpu/haotingjet-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
