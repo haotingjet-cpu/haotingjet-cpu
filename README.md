@@ -50,14 +50,5 @@ Here are some ideas to get you started:
 </div>
 
 <!--START_SECTION:waka-->
-
-```txt
-Rust         5 hrs 7 mins          ████████████▒░░░░░░░░░░░░   49.54 %
-Python       1 hr 40 mins          ████░░░░░░░░░░░░░░░░░░░░░   16.18 %
-TeX          1 hr 27 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   14.06 %
-Markdown     53 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 %
-PowerShell   26 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 %
-```
-
 <!--END_SECTION:waka-->
 
