@@ -16,7 +16,7 @@
 |:---|:---|:---|
 |[IdeForExam](https://github.com/haotingjet-cpu/IdeforExam)| 準備 `c++`考試用 IDE，支援在 IDE 中察看 [tioj](https://tioj.ck.tp.edu.tw/) 的題目|是|
 |[mie_simulation](https://github.com/haotingjet-cpu/mie_simulation)|米式散射的蒙地卡羅模擬範例|否|
-|[latex_lalala_cli](https://github.com/haotingjet-cpu/latex_lalala_cli)|快速建立小型 latex 專案架構|否|
+|[latex_lalala_cli](https://github.com/haotingjet-cpu/latex_lalala_cli)|快速建立小型現代化 latex 專案架構|否|
 
 當然還有其他不過那些較不適我最想展示的了😅😅
 
